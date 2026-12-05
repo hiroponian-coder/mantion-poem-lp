@@ -295,5 +295,12 @@
             }
         }
     </script>
+
+    <!-- demo-banner: ポートフォリオ用のデモサイトであることを常に表示する帯 -->
+    <style>
+      body { padding-bottom: 28px; }
+      #demo-banner { position: fixed; left: 0; right: 0; bottom: 0; z-index: 2147483000; height: 28px; display: flex; align-items: center; justify-content: center; background: rgba(15,23,42,.88); color: #e2e8f0; font: 500 11px/1 'Noto Sans JP', sans-serif; letter-spacing: .05em; pointer-events: none; }
+    </style>
+    <div id="demo-banner" role="note">デモサイト（架空の店舗・企業です）</div>
 </body>
 </html>
