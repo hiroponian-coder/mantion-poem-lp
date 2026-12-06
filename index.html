@@ -242,6 +242,13 @@
                 「THE CELESTIAL TOWER」への第一歩を。<br>
                 資料請求・モデルルーム見学のご予約を承ります。
             </p>
+            <div class="flex flex-col md:flex-row justify-center gap-8">
+                <button type="button" data-demo-notice="demo-notice" aria-controls="demo-notice" class="px-12 py-5 border border-noble-black hover:bg-noble-black hover:text-white transition-all tracking-[0.3em] font-sans uppercase text-xs md:text-sm">Request Catalog</button>
+                <button type="button" data-demo-notice="demo-notice" aria-controls="demo-notice" class="px-12 py-5 bg-gold text-white hover:bg-gold-dark transition-all tracking-[0.3em] font-sans uppercase text-xs md:text-sm shadow-xl">Reservation</button>
+            </div>
+            <p id="demo-notice" role="status" hidden class="mt-12 mx-auto max-w-xl border border-gold text-noble-black px-6 py-4 text-xs md:text-sm tracking-widest leading-loose">
+                このサイトはポートフォリオ用のデモです。実際の資料請求・ご予約は受け付けていません。
+            </p>
         </div>
     </section>
 
@@ -293,5 +300,15 @@
       #demo-banner { position: fixed; left: 0; right: 0; bottom: 0; z-index: 2147483000; height: 28px; display: flex; align-items: center; justify-content: center; background: rgba(15,23,42,.88); color: #e2e8f0; font: 500 11px/1 'Noto Sans JP', sans-serif; letter-spacing: .05em; pointer-events: none; }
     </style>
     <div id="demo-banner" role="note">デモサイト（架空の店舗・企業です）</div>
+
+    <!-- Demo notice: buttons show an in-page note (no real booking/application exists) -->
+    <script>
+        document.querySelectorAll('[data-demo-notice]').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                var note = document.getElementById(btn.getAttribute('data-demo-notice'));
+                if (note) { note.hidden = false; }
+            });
+        });
+    </script>
 </body>
 </html>
